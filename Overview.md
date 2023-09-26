@@ -1,3 +1,3 @@
 ## Overview
-- [ ] Install
+- [ ] [Install](install)
 - [ ] Download
